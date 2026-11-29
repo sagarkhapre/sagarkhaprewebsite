@@ -10,6 +10,12 @@ Every change to the website is recorded here, newest first.
 
 ---
 
+## v1.5 — 29 Nov 2026 — Lok Sabha seats and women's quota post (English + Hindi)
+**Added**
+- New post "More MPs, more women in Parliament: what does the new seat bill mean for Vidarbha?" at `/blog/lok-sabha-seats-women-quota/` (My Take): what the bill says, why it failed in April, state-wise seat table, both sides, what it means for Nagpur and Vidarbha, Sagar's take, and episode links.
+- Hindi version at `/blog/lok-sabha-seats-women-quota/hi/` with an English | हिंदी switch on both pages and hreflang tags.
+- Share image (`share.jpg`), episode thumbnails, blog home card with "हिंदी में पढ़ें", and both pages in the sitemap.
+
 ## v1.4.2 — 27 Nov 2026 — Same header everywhere, Hindi links, easier Hindi font
 **Changed**
 - All blog pages (blog home, 8 category pages, all posts) now use the same header as the home page: logo, "Sagar Khapre" and "ARE BAAP RE PODCAST" (second line hidden on phones, like the home page). The blog template is updated so future pages match.

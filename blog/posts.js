@@ -11,6 +11,17 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
  {
+  "slug":"lok-sabha-seats-women-quota",
+  "title":"More MPs, more women in Parliament: what does the new seat bill mean for Vidarbha?",
+  "cat":"my-take",
+  "date":"2026-11-29",
+  "read":"5 min read",
+  "excerpt":"543 to about 815 Lok Sabha seats, one-third for women, shares frozen till 2051. What the bill says, both sides, and what it means for Nagpur and Vidarbha.",
+  "big":"543 &rarr;<br>815",
+  "small":"33% for women",
+  "hi":"/blog/lok-sabha-seats-women-quota/hi/"
+ },
+ {
   "slug":"fssai-bisleri-packaged-food",
   "title":"After the Bisleri batch and the Supreme Court order, will you still trust packaged food?",
   "cat":"health-myths",
