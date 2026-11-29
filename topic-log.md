@@ -25,3 +25,5 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-11-28 18:40 IST | weekly | Nagpur tree census 48 lakh trees (+124% vs 2011), real green cover or just a count | Nagpur | nagpur-vidarbha | pitched | 
 2026-11-28 18:40 IST | weekly | Bhargavastra, Nagpur-made counter-swarm drone system completes Pokaran trials | India | tech-ai | pitched | 
 2026-11-28 18:40 IST | weekly | Panchayat season 5 trailer, is Phulera closer to real local politics | India | my-take | pitched | 
+2026-11-29 10:43 IST | watch | Desi Batman by Sujal Jaiswar, AI plus live action for Rs 5,000 an episode, is AI the new film school | India | tech-ai | pitched | 
+2026-11-29 10:43 IST | watch | Cabinet clears women's quota + 50% Lok Sabha seat rise (543 to ~815), special sitting from 30 Nov | India | my-take | pitched | 
