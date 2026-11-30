@@ -27,3 +27,4 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-11-28 18:40 IST | weekly | Panchayat season 5 trailer, is Phulera closer to real local politics | India | my-take | pitched | 
 2026-11-29 10:43 IST | watch | Desi Batman by Sujal Jaiswar, AI plus live action for Rs 5,000 an episode, is AI the new film school | India | tech-ai | pitched | 
 2026-11-29 10:43 IST | watch | Cabinet clears women's quota + 50% Lok Sabha seat rise (543 to ~815), special sitting from 30 Nov | India | my-take | published | https://sagarkhaprepodcast.in/blog/lok-sabha-seats-women-quota/
+2026-11-30 07:43 IST | watch | Rising Nagpur infra investment meet, Rs 40,000 Cr target, 400 investors: real change or just an event | Nagpur | nagpur-vidarbha | pitched | 
