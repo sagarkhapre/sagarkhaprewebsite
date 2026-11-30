@@ -10,6 +10,19 @@ Every change to the website is recorded here, newest first.
 
 ---
 
+## v1.7 — 30 Nov 2026 — Search (SEO) improvements
+**Changed**
+- Shorter Google titles (under 60 characters) for all 6 posts (English and Hindi) and the 8 category pages. Headlines on the pages are unchanged.
+- Shorter Google descriptions (about 120 to 145 characters) for the homepage and all 6 posts.
+- Each category page now has its own description under the heading, also used for Google.
+- Post cards on the blog home, category pages and the homepage "Latest takes" are now written into the page by `scripts/build_blog.py`, so Google and slow phones see them without JavaScript. They look exactly the same as before.
+
+**Tested**
+- Pixel comparison of all 16 pages at phone and laptop size against v1.6: only the category intro text differs.
+
+**Not changed**
+- Homepage photos (cricketers, officers, celebrities) left as they are: already well compressed and lazy-loaded.
+
 ## v1.6 — 30 Nov 2026 — Google Analytics
 **Added**
 - Google tag for Google Analytics (GTM-NTJ82HJD) right after `<head>` on every page: home, blog home, all posts (English and Hindi) and category pages. Also added to `scripts/blog_template.html`, so rebuilt blog pages keep it.
