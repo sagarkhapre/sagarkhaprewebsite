@@ -28,3 +28,4 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-11-29 10:43 IST | watch | Desi Batman by Sujal Jaiswar, AI plus live action for Rs 5,000 an episode, is AI the new film school | India | tech-ai | pitched | 
 2026-11-29 10:43 IST | watch | Cabinet clears women's quota + 50% Lok Sabha seat rise (543 to ~815), special sitting from 30 Nov | India | my-take | published | https://sagarkhaprepodcast.in/blog/lok-sabha-seats-women-quota/
 2026-11-30 07:43 IST | watch | Rising Nagpur infra investment meet, Rs 40,000 Cr target, 400 investors: real change or just an event | Nagpur | nagpur-vidarbha | pitched | 
+2026-11-30 16:44 IST | watch | Sensex jumps 1,682 points, Nifty back above 26,000 on record FII buying: real recovery or FOMO trap | India | business-startups | pitched | 
