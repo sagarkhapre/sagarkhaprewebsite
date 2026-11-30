@@ -10,6 +10,11 @@ Every change to the website is recorded here, newest first.
 
 ---
 
+## v1.6 — 30 Nov 2026 — Google Analytics
+**Added**
+- Google tag for Google Analytics (GTM-NTJ82HJD) right after `<head>` on every page: home, blog home, all posts (English and Hindi) and category pages. Also added to `scripts/blog_template.html`, so rebuilt blog pages keep it.
+- Nothing visible changes for visitors; reader numbers show in Google Analytics (Reports → Realtime).
+
 ## v1.5 — 29 Nov 2026 — Lok Sabha seats and women's quota post (English + Hindi)
 **Added**
 - New post "More MPs, more women in Parliament: what does the new seat bill mean for Vidarbha?" at `/blog/lok-sabha-seats-women-quota/` (My Take): what the bill says, why it failed in April, state-wise seat table, both sides, what it means for Nagpur and Vidarbha, Sagar's take, and episode links.
