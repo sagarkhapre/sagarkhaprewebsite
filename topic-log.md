@@ -31,3 +31,4 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-11-30 16:44 IST | watch | Sensex jumps 1,682 points, Nifty back above 26,000 on record FII buying: real recovery or FOMO trap | India | business-startups | pitched | 
 2026-12-01 13:43 IST | watch | Tata Sons board clears IPO plan by casting vote, Noel Tata dissents: should Tata go public | India | business-startups | pitched | 
 2026-12-01 13:43 IST | watch | Gukesh trails Sindarov 4-2 after Game 6, can he pull off a historic comeback | World | my-take | pitched | 
+2026-12-02 13:50 IST | watch | Mahindra to make military aircraft at MIHAN (121 acres, ~1,000 jobs): is Nagpur finally a defence hub | Nagpur | business-startups | pitched | 
