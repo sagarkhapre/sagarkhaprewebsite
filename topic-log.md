@@ -35,3 +35,6 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-12-04 13:43 IST | watch | RBI hikes repo 50 bps to 6%, EMIs up: prepay home loan or wait | India | business-startups | pitched | 
 2026-12-04 13:43 IST | watch | Nagpur winter session 7-18 Dec, will Vidarbha issues get answers in 10 days | Nagpur | nagpur-vidarbha | pitched | 
 2026-12-05 13:50 IST | watch | Gambhir sack petition + viral 'Punch Gambhir' game after 0-0 NZ draw: is Gambhir the problem or India's Test team | India | cricket-sports | pitched | 
+2026-12-05 18:40 IST | weekly | Maharashtra FDA seizes Rs 108 Cr supplements, Rs 41.67 Cr Herbalife stock from 2 Nagpur warehouses: is your protein powder safe | Nagpur | health-myths | pitched | 
+2026-12-05 18:40 IST | weekly | Avengers: Doomsday Rs 75 Cr+ advance bookings beat Endgame: why Indians queue for Marvel but not Bollywood | India | my-take | pitched | 
+2026-12-05 18:40 IST | weekly | IPL 2027 auction cut to 282 players for 66 slots: can Vidarbha's 8 (Atharva Taide) get bought | Nagpur | cricket-sports | pitched | 
