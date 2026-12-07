@@ -39,3 +39,5 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-12-05 18:40 IST | weekly | Avengers: Doomsday Rs 75 Cr+ advance bookings beat Endgame: why Indians queue for Marvel but not Bollywood | India | my-take | pitched | 
 2026-12-05 18:40 IST | weekly | IPL 2027 auction cut to 282 players for 66 slots: can Vidarbha's 8 (Atharva Taide) get bought | Nagpur | cricket-sports | pitched | 
 2026-12-06 13:55 IST | watch | SpiceJet grounds all flights till 10 Dec yet kept selling tickets, refunds stuck: should a broke airline be allowed to sell | India | business-startups | pitched | 
+2026-12-07 13:44 IST | watch | Narayana Murthy to IT firms: redeploy staff when AI takes their task, don't show them the door | India | tech-ai | pitched | 
+2026-12-07 13:44 IST | watch | Sanju Samson dropped from T20I squad vs Sri Lanka after World Cup Player of the Tournament (Faiz Fazal episode link) | India | cricket-sports | pitched | 
