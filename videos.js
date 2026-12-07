@@ -1,10 +1,10 @@
-window.VIDEOS_UPDATED = "2026-12-06";
+window.VIDEOS_UPDATED = "2026-12-07";
 window.VIDEOS = [
 {
 "id": "KUvQ1KTkMcg",
 "title": "Share it with your friends",
 "date": "2026-12-05",
-"views": 453,
+"views": 671,
 "duration": "",
 "thumb": "https://i.ytimg.com/vi/KUvQ1KTkMcg/hqdefault.jpg"
 },
@@ -12,7 +12,7 @@ window.VIDEOS = [
 "id": "z97K2nqBBsQ",
 "title": "Best Tip for Instagram Growth ft. Shashank Gattewar",
 "date": "2026-12-04",
-"views": 1096,
+"views": 1104,
 "duration": "",
 "thumb": "https://i.ytimg.com/vi/z97K2nqBBsQ/hqdefault.jpg"
 },
@@ -20,7 +20,7 @@ window.VIDEOS = [
 "id": "lkw708KZ7go",
 "title": "Lessons from the legend: Rahul Dravid",
 "date": "2026-12-03",
-"views": 5071,
+"views": 5396,
 "duration": "",
 "thumb": "https://i.ytimg.com/vi/lkw708KZ7go/hqdefault.jpg"
 },
@@ -28,7 +28,7 @@ window.VIDEOS = [
 "id": "SaYJ4gc2sWw",
 "title": "Next Gen Vidarbha Cricketers are Amazing",
 "date": "2026-12-02",
-"views": 1852,
+"views": 1868,
 "duration": "",
 "thumb": "https://i.ytimg.com/vi/SaYJ4gc2sWw/hqdefault.jpg"
 },
@@ -36,7 +36,7 @@ window.VIDEOS = [
 "id": "jRFT6y_8Giw",
 "title": "Is your car number plate illegal? ⚠️",
 "date": "2026-12-01",
-"views": 25700,
+"views": 25917,
 "duration": "",
 "thumb": "https://i.ytimg.com/vi/jRFT6y_8Giw/hqdefault.jpg"
 },
@@ -52,7 +52,7 @@ window.VIDEOS = [
 "id": "G_tO01kG-0g",
 "title": "Why Demonetisation? Dhurandhar 2's Pakistan Link",
 "date": "2026-11-27",
-"views": 2437,
+"views": 2440,
 "duration": "",
 "thumb": "https://i.ytimg.com/vi/G_tO01kG-0g/hqdefault.jpg"
 },
@@ -68,7 +68,7 @@ window.VIDEOS = [
 "id": "ZJlm6zJm-cQ",
 "title": "Why You Should Eat Whole Eggs Every Day 💪🥚",
 "date": "2026-11-25",
-"views": 92440,
+"views": 93083,
 "duration": "",
 "thumb": "https://i.ytimg.com/vi/ZJlm6zJm-cQ/hqdefault.jpg"
 },
