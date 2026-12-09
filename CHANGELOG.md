@@ -10,6 +10,12 @@ Every change to the website is recorded here, newest first.
 
 ---
 
+## v1.8 — 10 Dec 2026 — Namo Shetkari and loan waiver post
+**Added**
+- New post in Nagpur & Vidarbha: "Loan waiver or Namo Shetkari: why can't a farmer get both?" at `/blog/namo-shetkari-loan-waiver/`. It covers what was decided in the 9 Dec Assembly reply, a who-gets-what table, both sides, what it means for Vidarbha, Sagar's take, and episode links (Vidarbha farmer, Akshay Wakhare, Bhau Kadam).
+- Share image (`share.jpg`) for WhatsApp and social previews.
+- The post now shows on the blog home, the Nagpur & Vidarbha category page and the homepage "Latest takes", and is added to `sitemap.xml` (rebuilt with `scripts/build_blog.py`).
+
 ## v1.7 — 30 Nov 2026 — Search (SEO) improvements
 **Changed**
 - Shorter Google titles (under 60 characters) for all 6 posts (English and Hindi) and the 8 category pages. Headlines on the pages are unchanged.
