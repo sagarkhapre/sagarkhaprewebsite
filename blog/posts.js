@@ -11,6 +11,16 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
  {
+  "slug":"namo-shetkari-loan-waiver",
+  "title":"Loan waiver or Namo Shetkari: why can't a farmer get both?",
+  "cat":"nagpur-vidarbha",
+  "date":"2026-12-09",
+  "read":"5 min read",
+  "excerpt":"About 56 lakh farmers who got the loan waiver will miss Namo Shetkari's &#8377;6,000 for a year. What was decided, both sides, and what it means for Vidarbha.",
+  "big":"&#8377;6,000<br>on hold",
+  "small":"for loan-waiver farmers"
+ },
+ {
   "slug":"lok-sabha-seats-women-quota",
   "title":"More MPs, more women in Parliament: what does the new seat bill mean for Vidarbha?",
   "cat":"my-take",
