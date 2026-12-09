@@ -43,3 +43,5 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-12-07 13:44 IST | watch | Sanju Samson dropped from T20I squad vs Sri Lanka after World Cup Player of the Tournament (Faiz Fazal episode link) | India | cricket-sports | pitched | 
 2026-12-08 13:43 IST | watch | Maharashtra drought list hits 316 of 358 talukas, Rs 15,000 Cr set aside: will relief reach farmers (Vidarbha farmer episode link) | Nagpur | nagpur-vidarbha | pitched | 
 2026-12-08 13:43 IST | watch | HDFC and ICICI to stop SMS alerts for payments up to Rs 500 from January 2027: convenience or fraud risk | India | tech-ai | pitched | 
+2026-12-09 13:43 IST | watch | Maharashtra drops Namo Shetkari Rs 6,000 for a year for ~58 lakh loan-waiver farmers: relief or one hand takes what the other gives (farmer episode link) | Nagpur | nagpur-vidarbha | pitched | 
+2026-12-09 13:43 IST | watch | RBI freezes all withdrawals at Nagpur's Nirmal Urban Co-op Bank for 6 months: is your money safe in a co-op bank | Nagpur | business-startups | pitched | 
