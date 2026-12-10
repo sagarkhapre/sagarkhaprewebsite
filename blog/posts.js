@@ -18,7 +18,8 @@ window.BLOG_POSTS = [
   "read":"5 min read",
   "excerpt":"About 56 lakh farmers who got the loan waiver will miss Namo Shetkari's &#8377;6,000 for a year. What was decided, both sides, and what it means for Vidarbha.",
   "big":"&#8377;6,000<br>on hold",
-  "small":"for loan-waiver farmers"
+  "small":"for loan-waiver farmers",
+  "hi":"/blog/namo-shetkari-loan-waiver/hi/"
  },
  {
   "slug":"lok-sabha-seats-women-quota",

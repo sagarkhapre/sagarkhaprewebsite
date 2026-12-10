@@ -10,6 +10,13 @@ Every change to the website is recorded here, newest first.
 
 ---
 
+## v1.9 — 10 Dec 2026 — Namo Shetkari post: photos, quick summary, Hindi version
+**Added**
+- Hindi version of the Namo Shetkari post at `/blog/namo-shetkari-loan-waiver/hi/`: Hind font for Hindi text, hreflang links both ways, EN/हिं switch on both pages, and a "hi" link in `posts.js`.
+- Four of Sagar's own farm photos in the post (women farmers collage, dry cotton field, cotton field visit, solar pump and wheat field), credited "Photo: Sagar Khapre". They're compressed and lazy-loaded.
+- A "What's happening, in 30 seconds" box near the top that explains what changed, why, who is affected, the pending instalments, and a simple example.
+- Blog home, category page, homepage cards and `sitemap.xml` rebuilt (now 18 URLs).
+
 ## v1.8 — 10 Dec 2026 — Namo Shetkari and loan waiver post
 **Added**
 - New post in Nagpur & Vidarbha: "Loan waiver or Namo Shetkari: why can't a farmer get both?" at `/blog/namo-shetkari-loan-waiver/`. It covers what was decided in the 9 Dec Assembly reply, a who-gets-what table, both sides, what it means for Vidarbha, Sagar's take, and episode links (Vidarbha farmer, Akshay Wakhare, Bhau Kadam).
