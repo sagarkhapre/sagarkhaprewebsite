@@ -45,3 +45,5 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-12-08 13:43 IST | watch | HDFC and ICICI to stop SMS alerts for payments up to Rs 500 from January 2027: convenience or fraud risk | India | tech-ai | pitched | 
 2026-12-09 13:43 IST | watch | Maharashtra drops Namo Shetkari Rs 6,000 for a year for ~58 lakh loan-waiver farmers: relief or one hand takes what the other gives (farmer episode link) | Nagpur | nagpur-vidarbha | published | https://sagarkhaprepodcast.in/blog/namo-shetkari-loan-waiver/
 2026-12-09 13:43 IST | watch | RBI freezes all withdrawals at Nagpur's Nirmal Urban Co-op Bank for 6 months: is your money safe in a co-op bank | Nagpur | business-startups | pitched | 
+2026-12-10 14:05 IST | watch | Sourav Joshi pushes 80-yr-old grandfather into pool for vlog (8M+ views, apology): where should creators draw the line | India | my-take | pitched | 
+2026-12-10 14:05 IST | watch | Spanish Chess.com commentators mock Gukesh's accent ('curry masala'), Cuenca apologises: is racism still normal in world chess | World | my-take | pitched | 
