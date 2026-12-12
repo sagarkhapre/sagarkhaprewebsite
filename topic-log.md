@@ -49,3 +49,5 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-12-10 14:05 IST | watch | Spanish Chess.com commentators mock Gukesh's accent ('curry masala'), Cuenca apologises: is racism still normal in world chess | World | my-take | pitched | 
 2026-12-11 13:43 IST | watch | Vinesh Phogat 6-month WFI suspension till May 2027: discipline or settling scores (Faiz Fazal episode link) | India | cricket-sports | pitched | 
 2026-12-11 13:43 IST | watch | Delhi HC lets Torrent keep selling generic oral semaglutide, weight-loss pills 50-90% cheaper: take one without a doctor? | India | health-myths | pitched | 
+2026-12-12 13:42 IST | watch | Nagpur FDA officer Archana Khandare's viral video vs Tukaram Mundhe suspension: strict accountability or unfair boss | Nagpur | nagpur-vidarbha | pitched | 
+2026-12-12 13:42 IST | watch | Siraj likes then unlikes AI clip of Kohli slamming Gambhir before SL ODIs: AI fakes and player social media | India | cricket-sports | pitched | 
