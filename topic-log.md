@@ -51,3 +51,6 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-12-11 13:43 IST | watch | Delhi HC lets Torrent keep selling generic oral semaglutide, weight-loss pills 50-90% cheaper: take one without a doctor? | India | health-myths | pitched | 
 2026-12-12 13:42 IST | watch | Nagpur FDA officer Archana Khandare's viral video vs Tukaram Mundhe suspension: strict accountability or unfair boss | Nagpur | nagpur-vidarbha | pitched | 
 2026-12-12 13:42 IST | watch | Siraj likes then unlikes AI clip of Kohli slamming Gambhir before SL ODIs: AI fakes and player social media | India | cricket-sports | pitched | 
+2026-12-12 18:40 IST | weekly | India's 2026 Google Year in Search: gold rate #1, Gemini and Claude in top 10, ChatGPT out: what India's searches say about us | India | tech-ai | pitched | 
+2026-12-12 18:40 IST | weekly | Maharashtra passes paper-leak law in Nagpur session (7-10 yrs jail, Rs 10 Cr fine, 2-month probes): will it stop leaks | Nagpur | nagpur-vidarbha | pitched | 
+2026-12-12 18:40 IST | weekly | 2026 India's biggest box-office year, Dhurandhar 2 earned Rs 1 of every Rs 10: where is Marathi cinema (Bhau Kadam episode link) | India | my-take | pitched | 
