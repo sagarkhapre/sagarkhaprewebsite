@@ -54,3 +54,5 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-12-12 18:40 IST | weekly | India's 2026 Google Year in Search: gold rate #1, Gemini and Claude in top 10, ChatGPT out: what India's searches say about us | India | tech-ai | pitched | 
 2026-12-12 18:40 IST | weekly | Maharashtra passes paper-leak law in Nagpur session (7-10 yrs jail, Rs 10 Cr fine, 2-month probes): will it stop leaks | Nagpur | nagpur-vidarbha | pitched | 
 2026-12-12 18:40 IST | weekly | 2026 India's biggest box-office year, Dhurandhar 2 earned Rs 1 of every Rs 10: where is Marathi cinema (Bhau Kadam episode link) | India | my-take | pitched | 
+2026-12-13 13:44 IST | watch | WhatsApp/Telegram SIM binding from 1 Jan 2027 (DoT 12 Dec), will your WhatsApp stop | India | tech-ai | pitched | 
+2026-12-13 13:44 IST | watch | Nagpur water crunch, Totladoh 34% vs 94%, 496 villages short, shut water parks? (farmer episode link) | Nagpur | nagpur-vidarbha | pitched | 
