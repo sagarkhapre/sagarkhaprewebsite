@@ -1,10 +1,10 @@
-window.VIDEOS_UPDATED = "2026-12-13";
+window.VIDEOS_UPDATED = "2026-12-14";
 window.VIDEOS = [
 {
 "id": "AvvqlCbawWE",
 "title": "First Time on Stage, Won the Open Mic | Nagpur's best open mic | Open Mic Full Episode",
 "date": "2026-12-10",
-"views": 436,
+"views": 468,
 "duration": "",
 "thumb": "https://i.ytimg.com/vi/AvvqlCbawWE/hqdefault.jpg"
 }
