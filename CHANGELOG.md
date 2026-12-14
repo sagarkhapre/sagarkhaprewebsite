@@ -10,6 +10,13 @@ Every change to the website is recorded here, newest first.
 
 ---
 
+## v2.0 — 14 Dec 2026 — Sponsor page
+**Added**
+- New sponsor page at `/sponsor/` for brands: channel numbers, growth, episode thumbnails, guest posters, where a sponsor's logo sits on set, a priced rate card, three packages, the founding sponsor offer, and a "Message Sagar on Instagram" button.
+- The sponsor deck as a downloadable PDF (`/sponsor/Sagar-Khapre-Sponsor-Deck.pdf`), with a download button at the top and bottom of the page.
+- Hero photo for the page (`img/sponsor-hero.jpg`).
+- The page is hidden from Google (`noindex`) and isn't linked from the homepage or the sitemap, so only brands who get the link see the prices.
+
 ## v1.9 — 10 Dec 2026 — Namo Shetkari post: photos, quick summary, Hindi version
 **Added**
 - Hindi version of the Namo Shetkari post at `/blog/namo-shetkari-loan-waiver/hi/`: Hind font for Hindi text, hreflang links both ways, EN/हिं switch on both pages, and a "hi" link in `posts.js`.
