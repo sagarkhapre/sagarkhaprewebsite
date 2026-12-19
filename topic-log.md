@@ -57,3 +57,6 @@ Gukesh vs Sindarov World Chess Championship (24 Nov to 12 Dec, Geneva); Ramayana
 2026-12-13 13:44 IST | watch | WhatsApp/Telegram SIM binding from 1 Jan 2027 (DoT 12 Dec), will your WhatsApp stop | India | tech-ai | pitched | 
 2026-12-13 13:44 IST | watch | Nagpur water crunch, Totladoh 34% vs 94%, 496 villages short, shut water parks? (farmer episode link) | Nagpur | nagpur-vidarbha | pitched | 
 2026-12-14 13:55 IST | watch | Kohli 136 + Rohit 116, India make 340 yet lose 1st ODI to Sri Lanka (first SL ODI win in India since 2017): is bowling the real problem (Cricket Weakness episode link) | India | cricket-sports | pitched | 
+2026-12-19 18:43 IST | weekly | Ex-Infosys CEO Vishal Sikka at IIT Delhi: software development deserves to be replaced by AI, 30-60x productivity: is coding still a safe career | India | tech-ai | pitched | 
+2026-12-19 18:43 IST | weekly | RBI flags viral fake notes (Rs 10 plastic 'Cash Coupon', Bhagat Singh/Shivaji designs) while real polymer Rs 10/20 trials are planned: why we believe WhatsApp money rumours | India | my-take | pitched | 
+2026-12-19 18:43 IST | weekly | Nagpur session ends with farmers on towers and tractors (Rohit Pawar march, BSNL tower protest, Tupkar march): did Vidarbha's farmers get answers | Nagpur | nagpur-vidarbha | pitched | 
