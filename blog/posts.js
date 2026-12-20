@@ -11,6 +11,16 @@ window.BLOG_CATEGORIES = [
 ];
 window.BLOG_POSTS = [
  {
+  "slug":"bank-of-maharashtra-cyber-fraud",
+  "title":"Hackers took ₹92 crore from Bank of Maharashtra. Is your money safe?",
+  "cat":"tech-ai",
+  "date":"2026-12-21",
+  "read":"6 min read",
+  "excerpt":"&#8377;92.54 crore moved out in 1,113 transfers to 57 banks in 4 days. How the maker-checker and OTP attack worked, who lost money, and what you should do.",
+  "big":"&#8377;92 Cr<br>in 4 days",
+  "small":"Bank of Maharashtra hack"
+ },
+ {
   "slug":"namo-shetkari-loan-waiver",
   "title":"Loan waiver or Namo Shetkari: why can't a farmer get both?",
   "cat":"nagpur-vidarbha",
