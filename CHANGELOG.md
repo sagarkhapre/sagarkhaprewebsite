@@ -10,6 +10,13 @@ Every change to the website is recorded here, newest first.
 
 ---
 
+## v2.1 — 20 Dec 2026 — Bank of Maharashtra cyber fraud post (English + Hindi)
+**Added**
+- New post in Tech & AI: "Hackers took ₹92 crore from Bank of Maharashtra. Is your money safe?" at `/blog/bank-of-maharashtra-cyber-fraud/`. It covers what happened (14–17 Dec), how the maker-checker and OTP attack worked, where the money came from, what we know and don't know yet, a comparison with the 2018 Cosmos Bank hack, a "what you should do" checklist (RBI zero liability rules, 1930 helpline), Sagar's take with ACP Narendra Hiware's words from the podcast, and episode links (ACP Hiware, RTO officers, Army Colonel).
+- Hindi version at `/blog/bank-of-maharashtra-cyber-fraud/hi/`: Hind font, hreflang links both ways, EN/हिं switch on both pages, and a "hi" link in `posts.js`.
+- Three designed graphics (timeline, how the hack worked, what to do), each with a phone version, in English and Hindi. Share image (`share.jpg`) for WhatsApp and social previews.
+- Blog home, Tech & AI category page, homepage cards and `sitemap.xml` rebuilt (now 20 URLs).
+
 ## v2.0 — 14 Dec 2026 — Sponsor page
 **Added**
 - New sponsor page at `/sponsor/` for brands: channel numbers, growth, episode thumbnails, guest posters, where a sponsor's logo sits on set, a priced rate card, three packages, the founding sponsor offer, and a "Message Sagar on Instagram" button.
